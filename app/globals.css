@@ -15,6 +15,15 @@
   --font-sans: 'Inter', sans-serif;
 }
 
+/* light theme overrides */
+[data-theme="light"] {
+  --color-dark: #FFFFFF;
+  --color-light: #F1F5F9;
+  --color-lighter: #E2E8F0;
+  --color-heading: #030712;
+  --color-body: #374151;
+}
+
 /* typography */
 body {
  @apply font-sans text-body bg-dark;

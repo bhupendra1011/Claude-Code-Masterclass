@@ -1,5 +1,6 @@
 import { Clock8 } from "lucide-react"
 import Link from "next/link"
+import ThemeToggle from "@/components/ThemeToggle/ThemeToggle"
 import styles from "./Navbar.module.css"
 
 export default function Navbar() {
@@ -18,6 +19,9 @@ export default function Navbar() {
         <ul>
           <li>
             <Link href="/heists/create">Create Heist</Link>
+          </li>
+          <li>
+            <ThemeToggle />
           </li>
         </ul>
       </nav>
